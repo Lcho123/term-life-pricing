@@ -1,0 +1,7 @@
+weight_status,bmi_from,underwriting,mortality_multiplier,annual_premium
+underweight,0.0,Table 1,1.25,641.92
+normal,18.5,Standard,1.0,548.48
+overweight,25.0,Standard,1.0,548.48
+obese_1,30.0,Table 1,1.25,641.92
+obese_2,35.0,Table 2,1.5,735.24
+obese_3,40.0,Table 4,2.0,932.52
